@@ -501,5 +501,24 @@
     "502": "The server is overloaded or under maintenance. This is not your fault, please try again later.",
     "503": "The server is overloaded or under maintenance. This is not your fault, please try again later.",
     "504": "The server took too long to respond. This is not your fault, please try again later."
+  },
+  "firebase_error": {
+    "generic": "Google service error",
+    "aborted": "The operation was interrupted by a data conflict. Please try again.",
+    "already-exists": "This data already exists.",
+    "cancelled": "The operation was canceled. Please try again.",
+    "data-loss": "Data was lost or corrupted. Please try again later.",
+    "deadline-exceeded": "The server took too long to respond. Please try again.",
+    "failed-precondition": "The operation can't be done in the current state. Please try again later.",
+    "internal": "The service ran into an internal problem. This is not your fault, please try again later.",
+    "invalid-argument": "The data sent is invalid. Please check it and try again.",
+    "not-found": "Data not found. It may have been deleted.",
+    "out-of-range": "The value is outside the allowed range.",
+    "permission-denied": "You don't have permission to access this data.",
+    "resource-exhausted": "Too many requests or quota exceeded. Please try again in a few minutes.",
+    "unauthenticated": "Your session is invalid. Please sign in again.",
+    "unavailable": "The service is temporarily unavailable. Please check your network and try again in a few minutes.",
+    "unimplemented": "This feature isn't supported or isn't enabled.",
+    "unknown": "Unknown service error. Please try again."
   }
 }

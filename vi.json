@@ -501,5 +501,24 @@
     "502": "Máy chủ đang quá tải hoặc bảo trì. Đây không phải lỗi của bạn, vui lòng thử lại sau.",
     "503": "Máy chủ đang quá tải hoặc bảo trì. Đây không phải lỗi của bạn, vui lòng thử lại sau.",
     "504": "Máy chủ phản hồi quá chậm. Đây không phải lỗi của bạn, vui lòng thử lại sau."
+  },
+  "firebase_error": {
+    "generic": "Lỗi dịch vụ Google",
+    "aborted": "Thao tác bị gián đoạn do xung đột dữ liệu. Vui lòng thử lại.",
+    "already-exists": "Dữ liệu này đã tồn tại.",
+    "cancelled": "Thao tác đã bị hủy. Vui lòng thử lại.",
+    "data-loss": "Dữ liệu bị mất hoặc hỏng. Vui lòng thử lại sau.",
+    "deadline-exceeded": "Máy chủ phản hồi quá chậm. Vui lòng thử lại.",
+    "failed-precondition": "Thao tác chưa thể thực hiện ở trạng thái hiện tại. Vui lòng thử lại sau.",
+    "internal": "Dịch vụ gặp sự cố nội bộ. Đây không phải lỗi của bạn, vui lòng thử lại sau.",
+    "invalid-argument": "Dữ liệu gửi đi không hợp lệ. Vui lòng kiểm tra lại rồi thử lại.",
+    "not-found": "Không tìm thấy dữ liệu. Dữ liệu có thể đã bị xóa.",
+    "out-of-range": "Giá trị nằm ngoài phạm vi cho phép.",
+    "permission-denied": "Bạn không có quyền truy cập dữ liệu này.",
+    "resource-exhausted": "Quá nhiều yêu cầu hoặc đã hết hạn mức. Vui lòng thử lại sau ít phút.",
+    "unauthenticated": "Phiên đăng nhập không hợp lệ. Vui lòng đăng nhập lại.",
+    "unavailable": "Dịch vụ đang tạm thời không khả dụng. Hãy kiểm tra mạng và thử lại sau ít phút.",
+    "unimplemented": "Tính năng này chưa được hỗ trợ hoặc chưa được bật.",
+    "unknown": "Lỗi không xác định từ dịch vụ. Vui lòng thử lại."
   }
 }
